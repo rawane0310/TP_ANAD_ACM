@@ -1,0 +1,6 @@
+# Dépendances
+venv/
+
+# IDE
+.vscode/
+

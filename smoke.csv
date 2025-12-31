@@ -1,0 +1,251 @@
+rownames,smoker,ban,age,education,afam,hispanic,gender
+1,yes,yes,41,hs,no,no,female
+2,yes,yes,44,some college,no,no,female
+3,no,no,19,some college,no,no,female
+4,yes,no,29,hs,no,no,female
+5,no,yes,28,some college,no,no,female
+6,no,no,40,some college,no,no,male
+7,yes,yes,47,some college,no,no,female
+8,yes,no,36,some college,no,no,male
+9,no,yes,49,some college,no,no,female
+10,no,no,44,some college,no,no,male
+11,no,no,33,some college,no,no,female
+12,no,no,49,hs,no,no,female
+13,no,yes,28,some college,no,no,male
+14,no,yes,32,some college,no,no,male
+15,no,yes,29,some college,no,no,female
+16,no,no,47,hs,no,no,male
+17,no,yes,36,some college,no,no,female
+18,no,yes,48,some college,no,no,female
+19,yes,yes,28,some college,no,no,female
+20,yes,yes,24,some college,no,no,male
+21,yes,yes,39,hs,no,no,male
+22,no,no,32,hs,no,no,female
+23,yes,no,60,hs,no,no,female
+24,no,yes,37,master,no,no,female
+25,yes,yes,31,some college,no,no,male
+26,yes,no,33,hs drop out,no,no,female
+27,no,no,49,college,yes,no,male
+28,no,yes,28,hs,no,no,female
+29,yes,no,24,hs,no,no,male
+30,no,no,27,college,no,no,male
+31,no,yes,31,master,no,no,male
+32,no,yes,41,hs drop out,no,no,male
+33,no,no,36,hs,no,no,female
+34,yes,no,48,hs,no,no,male
+35,no,no,50,hs,no,no,female
+36,no,yes,45,some college,no,no,male
+37,no,yes,23,some college,no,no,female
+38,no,no,29,some college,no,no,male
+39,yes,yes,51,some college,no,no,female
+40,yes,no,32,some college,no,no,female
+41,no,yes,57,some college,no,no,female
+42,yes,no,27,hs,no,no,male
+43,yes,yes,30,hs,no,no,female
+44,no,yes,39,hs,no,no,female
+45,yes,no,18,hs,no,no,female
+46,yes,yes,58,some college,no,no,male
+47,yes,yes,48,some college,no,no,female
+48,no,yes,30,college,no,no,male
+49,no,yes,37,some college,no,no,female
+50,yes,yes,41,hs,no,no,male
+51,no,yes,46,college,no,no,female
+52,no,yes,26,college,no,no,female
+53,no,yes,34,hs,no,no,female
+54,no,yes,34,some college,no,no,male
+55,no,yes,34,hs,no,no,female
+56,yes,yes,46,some college,no,yes,female
+57,no,no,44,hs,no,no,male
+58,no,yes,34,master,no,no,male
+59,no,no,35,some college,yes,no,female
+60,no,no,32,hs,no,yes,female
+61,no,no,51,college,no,no,female
+62,no,no,28,some college,no,no,female
+63,no,no,33,some college,no,no,female
+64,no,no,40,college,no,no,male
+65,no,yes,35,college,no,no,female
+66,no,yes,32,college,no,no,female
+67,no,yes,49,hs,no,no,female
+68,no,yes,48,master,no,no,male
+69,no,yes,48,master,no,no,female
+70,no,yes,37,some college,no,no,female
+71,no,yes,51,hs drop out,no,yes,female
+72,no,no,26,some college,no,yes,female
+73,no,no,49,hs drop out,no,yes,male
+74,no,no,19,some college,no,no,female
+75,no,yes,45,some college,no,no,male
+76,no,no,31,college,no,no,female
+77,no,no,23,college,no,no,female
+78,no,yes,39,master,no,no,male
+79,no,yes,28,college,no,no,male
+80,yes,yes,43,some college,no,no,male
+81,no,yes,41,some college,no,no,female
+82,no,no,50,hs drop out,no,yes,male
+83,no,no,58,hs,no,no,male
+84,no,yes,19,hs,yes,no,female
+85,yes,no,29,hs drop out,no,yes,male
+86,no,no,54,college,yes,no,male
+87,no,yes,32,hs,no,yes,female
+88,no,yes,40,master,no,no,male
+89,yes,yes,39,master,no,no,male
+90,no,yes,20,some college,no,no,female
+91,no,yes,32,college,no,no,male
+92,no,yes,62,master,no,no,female
+93,no,no,45,college,no,no,male
+94,no,yes,37,some college,no,no,female
+95,no,yes,60,hs,no,yes,male
+96,no,yes,40,college,no,no,female
+97,no,yes,33,college,no,no,male
+98,no,no,26,some college,no,no,male
+99,no,yes,41,hs drop out,no,yes,female
+100,yes,no,28,hs drop out,yes,yes,male
+101,no,yes,54,some college,no,yes,female
+102,no,yes,56,college,no,no,male
+103,no,yes,46,some college,no,no,female
+104,no,yes,34,some college,no,yes,female
+105,yes,yes,28,hs,no,yes,male
+106,no,yes,36,master,no,no,male
+107,no,yes,34,master,no,no,female
+108,no,yes,37,master,no,no,male
+109,no,yes,34,master,no,yes,female
+110,no,yes,22,hs drop out,no,yes,male
+111,yes,no,41,hs,no,no,male
+112,yes,no,45,hs,no,no,female
+113,no,yes,37,master,no,no,female
+114,no,no,46,some college,no,yes,male
+115,no,yes,44,hs,no,yes,female
+116,no,yes,27,some college,no,no,male
+117,no,no,66,master,no,no,female
+118,no,no,26,some college,no,no,male
+119,yes,no,67,hs,no,yes,male
+120,no,yes,48,hs,no,no,female
+121,no,yes,31,some college,no,no,male
+122,no,yes,31,some college,no,no,male
+123,no,no,41,college,no,no,female
+124,no,yes,19,some college,no,no,male
+125,no,yes,37,master,no,no,male
+126,no,yes,32,master,no,no,female
+127,no,no,41,college,no,no,female
+128,no,no,40,hs drop out,no,yes,male
+129,no,no,35,college,no,yes,male
+130,yes,yes,58,master,no,no,female
+131,yes,no,31,college,no,no,female
+132,no,yes,76,some college,no,no,female
+133,no,yes,28,hs,no,no,male
+134,no,no,24,hs drop out,no,yes,female
+135,no,no,30,hs,no,no,female
+136,no,yes,28,some college,no,no,male
+137,no,yes,43,some college,no,no,male
+138,no,yes,42,some college,no,no,female
+139,no,yes,26,master,no,no,male
+140,no,yes,26,master,no,no,female
+141,no,no,29,some college,no,no,female
+142,yes,no,21,hs drop out,no,yes,female
+143,no,no,26,hs,no,yes,male
+144,no,yes,35,hs,no,no,female
+145,no,no,30,some college,yes,no,male
+146,no,yes,36,some college,no,no,female
+147,no,yes,27,some college,no,no,female
+148,no,yes,30,some college,no,no,female
+149,no,yes,39,some college,yes,yes,female
+150,no,yes,37,master,no,no,male
+151,no,no,35,hs,no,no,female
+152,yes,yes,30,some college,no,yes,female
+153,no,no,34,hs drop out,no,yes,male
+154,yes,yes,22,hs,no,no,female
+155,no,yes,24,some college,no,yes,male
+156,yes,yes,21,hs,no,yes,male
+157,yes,yes,54,hs,no,no,female
+158,no,yes,27,college,no,no,female
+159,no,yes,22,hs,no,yes,female
+160,no,yes,56,college,no,no,male
+161,yes,no,28,hs,no,yes,female
+162,no,no,37,some college,no,no,female
+163,yes,no,24,hs drop out,no,yes,female
+164,no,yes,32,master,no,no,male
+165,no,no,21,some college,no,yes,male
+166,no,yes,38,hs,no,yes,female
+167,no,yes,20,hs drop out,no,yes,male
+168,no,yes,50,hs drop out,no,yes,female
+169,no,no,62,college,no,no,male
+170,no,no,76,hs drop out,no,no,male
+171,no,no,55,some college,no,no,female
+172,no,no,37,master,no,no,male
+173,no,no,30,some college,no,no,male
+174,no,no,46,hs drop out,yes,no,female
+175,no,yes,60,master,no,no,male
+176,yes,yes,61,college,no,no,male
+177,no,yes,41,some college,no,no,female
+178,no,no,33,hs drop out,no,yes,female
+179,yes,yes,24,some college,no,no,female
+180,no,yes,23,some college,no,no,male
+181,no,yes,20,some college,no,no,female
+182,no,yes,55,college,no,no,male
+183,no,yes,52,college,no,no,female
+184,no,no,23,college,yes,no,female
+185,no,no,42,some college,no,no,male
+186,no,yes,44,some college,no,no,male
+187,no,yes,28,some college,no,no,female
+188,no,yes,25,some college,no,yes,male
+189,no,yes,40,hs,no,no,female
+190,no,yes,50,college,no,no,male
+191,yes,yes,42,hs drop out,no,yes,male
+192,no,no,34,hs drop out,no,yes,female
+193,no,no,23,some college,no,yes,male
+194,no,yes,37,college,no,no,male
+195,yes,no,65,master,no,no,male
+196,no,yes,37,hs,no,yes,male
+197,no,yes,78,master,no,no,female
+198,no,yes,33,hs drop out,no,yes,female
+199,no,no,25,college,no,no,female
+200,no,no,35,some college,no,yes,female
+201,no,yes,40,college,no,no,male
+202,no,yes,19,hs drop out,no,no,male
+203,no,no,44,college,no,no,male
+204,no,no,71,hs,no,no,female
+205,no,no,20,hs,no,no,male
+206,no,no,43,hs,no,no,male
+207,no,no,31,college,no,no,female
+208,no,no,50,hs drop out,no,yes,male
+209,yes,yes,40,college,no,no,female
+210,no,no,30,hs drop out,no,yes,female
+211,no,no,53,some college,no,no,female
+212,yes,no,63,hs,no,no,female
+213,no,yes,51,master,no,no,female
+214,no,yes,23,hs drop out,no,yes,female
+215,yes,yes,27,hs drop out,yes,no,male
+216,no,yes,29,hs,no,yes,female
+217,no,no,23,hs drop out,no,yes,male
+218,no,no,21,hs drop out,no,yes,male
+219,no,no,63,college,no,no,male
+220,no,yes,59,hs,no,yes,female
+221,no,yes,24,hs,no,yes,male
+222,no,no,27,hs,no,yes,female
+223,no,yes,39,hs,no,yes,male
+224,no,no,29,college,no,no,male
+225,no,yes,29,college,no,no,female
+226,yes,no,35,some college,no,yes,male
+227,no,yes,40,hs drop out,no,yes,female
+228,no,no,21,some college,no,yes,male
+229,yes,yes,60,college,no,no,male
+230,no,yes,39,some college,no,no,female
+231,yes,yes,31,hs drop out,no,no,female
+232,no,yes,35,hs drop out,no,no,female
+233,no,yes,40,hs drop out,no,no,male
+234,yes,no,49,hs drop out,no,yes,male
+235,no,yes,38,master,no,yes,female
+236,no,yes,28,college,no,no,male
+237,no,yes,32,some college,no,yes,female
+238,yes,no,31,hs drop out,no,yes,male
+239,no,yes,32,master,no,yes,female
+240,no,yes,23,college,yes,no,female
+241,no,no,44,some college,no,no,male
+242,no,no,36,master,no,no,female
+243,yes,yes,61,hs drop out,no,yes,female
+244,yes,no,42,some college,no,no,male
+245,no,yes,35,college,no,yes,female
+246,no,yes,37,master,no,no,female
+247,no,no,37,college,no,no,male
+248,yes,no,32,hs drop out,no,yes,male
+249,no,yes,45,college,no,no,female
+250,yes,no,62,some college,no,no,male
